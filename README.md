@@ -24,3 +24,7 @@ Browse the experiment directories for the original materials. No unified executi
 ## 03 / Research context
 
 [Scientific portfolio and research profile](https://github.com/auroraleso)
+
+<div align="center">
+<img src="docs/meow-lab-notes.svg" width="100%" alt="Meow Carlo: Experimental physicist. Alignment checked. Laser pointer confiscated."/>
+</div>
